@@ -1,6 +1,7 @@
 [
     {
         "ticker": "mxrf11",
-        "tipo": "fundos-imobiliarios"
+        "tipo": "fundos-imobiliarios",
+        "setor": "fundo de papel"
     }
 ]

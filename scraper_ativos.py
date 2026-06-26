@@ -196,7 +196,7 @@ def obter_dados_ativo(session, ativo, timestamp_coleta):
     dados = {
         "ticker": ativo["ticker"].upper(),
         "tipo": ativo["tipo"],
-        "setor": ativo.get("setor"),          # opcional, pode preencher no ativos.json
+        "setor": ativo.get("setor"),
         "data_coleta": timestamp_coleta,
         "fonte": "statusinvest",
     }
